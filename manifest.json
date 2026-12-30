@@ -1,0 +1,17 @@
+{
+  "name": "Glutes & Abs Workout Tracker",
+  "short_name": "Glutes & Abs",
+  "description": "Track Monday, Wednesday, and Friday Glutes & Abs workouts, rest timers, PRs, and streaks.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8f7f5",
+  "theme_color": "#e11d48",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
